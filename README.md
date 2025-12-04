@@ -37,7 +37,6 @@ heart-disease/
 │   └── heart_model.pkl
 ├── train.py
 ├── predict.py
-├── requirements.txt
 └── README.md
 ```
 
